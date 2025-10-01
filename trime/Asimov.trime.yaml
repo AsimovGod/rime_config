@@ -191,6 +191,40 @@ preset_color_schemes:
     th4: *color1 #第四行文字颜色
 
 #--------配色开始----------------#
+
+
+
+  asimov_google:
+    dark_scheme: asimov_hong
+    name: 谷歌／黑橙
+    author: skoj <skoj@qq.com>
+    text_color: 0xff666666
+    candidate_text_color: 0xff000000
+    back_color: 0xffFFFFFF
+    border_color: 0xffE2E2E2
+    hilited_text_color: 0xff000000
+    hilited_back_color: 0xffFFFFFF
+    hilited_candidate_text_color: 0xffFFFFFF
+    hilited_candidate_back_color: 0xff3975CE
+
+  asimov_hong:
+    light_scheme: asimov_google
+    author: "风花絮"
+    back_color: 0xff353638
+    border_color: 0xff353638
+    candidate_text_color: 0xffffffff
+    hilited_back_color: 0x00141617
+    hilited_candidate_back_color: 0x30594231
+    hilited_candidate_text_color: 0xffffffff
+    hilited_text_color: 0xffc9cfd1
+    key_back_color: 0xff141617
+    label_color: 0xffffffff
+    name: "黑橙／谷歌"
+    off_key_text_color: 0xffd7d7d7
+    text_color: 0xffcd8c52
+
+
+
   yushe:
     name: 預設／default #方案名稱
     author: osfans #作者資訊
@@ -967,45 +1001,45 @@ preset_keyboards:
   #  height: 48
     ascii_mode: 0
     keys:
-      - {click: q, long_click: 1, key_back_color: bh1, key_text_color: th1}
-      - {click: w, long_click: 2, key_back_color: bh1, key_text_color: th1}
-      - {click: e, long_click: 3, key_back_color: bh1, key_text_color: th1}
-      - {click: r, long_click: 4, key_back_color: bh1, key_text_color: th1}
-      - {click: t, long_click: 5, key_back_color: bh1, key_text_color: th1}
-      - {click: y, long_click: 6, key_back_color: bh1, key_text_color: th1}
-      - {click: u, long_click: 7, key_back_color: bh1, key_text_color: th1}
-      - {click: i, long_click: 8, key_back_color: bh1, key_text_color: th1}
-      - {click: o, long_click: 9, key_back_color: bh1, key_text_color: th1}
-      - {click: p, long_click: 0, key_back_color: bh1, key_text_color: th1}
+      - {click: q, long_click: '_', key_back_color: bh1, key_text_color: th1}
+      - {click: w, long_click: '-', key_back_color: bh1, key_text_color: th1}
+      - {click: e, long_click: '=', key_back_color: bh1, key_text_color: th1}
+      - {click: r, long_click: '/', key_back_color: bh1, key_text_color: th1}
+      - {click: t, long_click: '\', key_back_color: bh1, key_text_color: th1}
+      - {click: y, long_click: '<', key_back_color: bh1, key_text_color: th1}
+      - {click: u, long_click: '>', key_back_color: bh1, key_text_color: th1}
+      - {click: i, long_click: '{}{Left}', key_back_color: bh1, key_text_color: th1}
+      - {click: o, long_click: '[]{Left}', key_back_color: bh1, key_text_color: th1}
+      - {click: p, long_click: '(){Left}', key_back_color: bh1, key_text_color: th1}
 
       - {width: 5, key_back_color: bh2, key_text_color: th2}
       - {click: a, long_click: select_all, key_back_color: bh2, key_text_color: th2}
       - {click: s, long_click: '@', key_back_color: bh2, key_text_color: th2}
       - {click: d, long_click: '#', key_back_color: bh2, key_text_color: th2}
       - {click: f, long_click: '$', key_back_color: bh2, key_text_color: th2}
-      - {click: g, long_click: '%', swipe_down: "date_time", key_back_color: bh2, key_text_color: th2}
-      - {click: h, long_click: '!', swipe_down: "+", key_back_color: bh2, key_text_color: th2}
-      - {click: j, long_click: '&', swipe_down: "-", key_back_color: bh2, key_text_color: th2}
-      - {click: k, long_click: '*', swipe_down: "_", key_back_color: bh2, key_text_color: th2}
-      - {click: l, long_click: '(){Left}', swipe_down: "=", key_back_color: bh2, key_text_color: th2}
+      - {click: g, long_click: '%', key_back_color: bh2, key_text_color: th2}
+      - {click: h, long_click: '&', key_back_color: bh2, key_text_color: th2}
+      - {click: j, long_click: '*', key_back_color: bh2, key_text_color: th2}
+      - {click: k, long_click: '!', key_back_color: bh2, key_text_color: th2}
+      - {click: l, long_click: '?', key_back_color: bh2, key_text_color: th2}
       - {width: 5, key_back_color: bh2, key_text_color: th2}
 
       - {click: Shift_L, composing: delimiter, width: 15, hilited_key_back_color: benter, key_back_color: bbs, key_text_color: tbs}
-      - {click: z, long_click: '`', swipe_down: '[]{Left}', key_back_color: bh3, key_text_color: th3}
-      - {click: x, long_click: cut, swipe_down: '{}{Left}', key_back_color: bh3, key_text_color: th3}
-      - {click: c, long_click: copy, swipe_down: ' ', key_back_color: bh3, key_text_color: th3}
+      - {click: z, long_click: '`', key_back_color: bh3, key_text_color: th3}
+      - {click: x, long_click: cut, key_back_color: bh3, key_text_color: th3}
+      - {click: c, long_click: copy, key_back_color: bh3, key_text_color: th3}
       - {click: v, long_click: paste_clip, swipe_down: paste, key_back_color: bh3, key_text_color: th3}
-      - {click: b, long_click: ";", swipe_down: "\\", key_back_color: bh3, key_text_color: th3}
-      - {click: n, long_click: ":", key_back_color: bh3, key_text_color: th3}
-      - {click: m, long_click: '?', swipe_down: "|", key_back_color: bh3, key_text_color: th3}
+      - {click: b, long_click: '|', key_back_color: bh3, key_text_color: th3}
+      - {click: n, long_click: ':', key_back_color: bh3, key_text_color: th3}
+      - {click: m, long_click: ';', key_back_color: bh3, key_text_color: th3}
       - {click: BackSpace, width: 15, swipe_up: Escape, key_back_color: bbs, key_text_color: tbs}
 
       - {click: Menu, width: 15, key_back_color: benter, key_text_color: tenter}
-      - {click: Keyboard_seldon2, long_click: liquid_keyboard_clipboard, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
-      - {click: ',', label: '，', long_click: "Left", swipe_up: "Left", swipe_left: "Left", key_back_color: bh4, key_text_color: th4}
+      - {click: liquid_keyboard_switch, long_click: liquid_keyboard_clipboard, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
+      - {click: ',', label: '，', long_click: "'", swipe_left: "Left", key_back_color: bh4, key_text_color: th4}
       - {click: space, long_click: Mode_switch, swipe_up: Mode_switch, swipe_left: Mode_switch, swipe_right: Mode_switch, width: 30, key_back_color: bkg, key_text_color: tkg}
-      - {click: '.', label: '。', long_click: "Right", swipe_up: "Right", swipe_right: "Right", key_back_color: bh4, key_text_color: th4}
-      - {click: Keyboard_seldon1, long_click: liquid_keyboard_switch, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
+      - {click: '.', label: '。', long_click: '"', swipe_right: "Right", key_back_color: bh4, key_text_color: th4}
+      - {click: Keyboard_seldon1, long_click: Keyboard_seldon2, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
       - {click: Return, width: 15, key_back_color: benter, key_text_color: tenter}
 
   seldon1:
@@ -1016,32 +1050,33 @@ preset_keyboards:
     ascii_mode: 1
     keys:
     
-      - {click: '<>{Left}', long_click: '{}{Left}', key_back_color: bgn, key_text_color: tgn}
-      - {click: '+', long_click: '#', key_back_color: bgn, key_text_color: tgn}
+      - {click: '<>{Left}', long_click: select_all, key_back_color: bgn, key_text_color: tgn}
+      - {click: '+', long_click: '±', key_back_color: bgn, key_text_color: tgn}
       - {click: 1}
       - {click: 2}
       - {click: 3}
-      - {click: Keyboard_asimovb, key_back_color: bgn, key_text_color: tgn}
+      - {click: Keyboard_asimovb, long_click: Keyboard_seldon2, key_back_color: bgn, key_text_color: tgn}
 
-      - {click: '_', long_click: '[]{Left}', key_back_color: bgn, key_text_color: tgn}
-      - {click: '-', long_click: '%', key_back_color: bgn, key_text_color: tgn}
-      - {click: 4, long_click: select_all}
+      - {click: '{}{Left}', long_click: cut, key_back_color: bgn, key_text_color: tgn}
+      - {click: '-', long_click: '_', key_back_color: bgn, key_text_color: tgn}
+      - {click: 4}
       - {click: 5}
       - {click: 6}
-      - {click: Keyboard_seldon2, key_back_color: bgn, key_text_color: tgn}
-
-      - {click: '(){Left}', long_click: '@', key_back_color: bgn, key_text_color: tgn}
-      - {click: '*', long_click: '±', key_back_color: bgn, key_text_color: tgn}
-      - {click: 7, long_click: cut}
-      - {click: 8, long_click: copy}
-      - {click: 9, long_click: paste_clip, swipe_down: paste}
       - {click: liquid_keyboard_switch, long_click: liquid_keyboard_clipboard, key_back_color: bbs, key_text_color: tbs}
 
-      - {click: '=', long_click: '≠', key_back_color: bgn, key_text_color: tgn}
-      - {click: '/', long_click: '\', key_back_color: bgn, key_text_color: tgn}
-      - {click: ., long_click: ':', key_back_color: bgn, key_text_color: tgn}
-      - {click: 0, long_click: space2}
+
+      - {click: '[]{Left}', long_click: copy, key_back_color: bgn, key_text_color: tgn}
+      - {click: '*', long_click: '^', key_back_color: bgn, key_text_color: tgn}
+      - {click: 7}
+      - {click: 8}
+      - {click: 9}
       - {click: BackSpace, key_back_color: bgn, key_text_color: tgn}
+ 
+      - {click: '(){Left}', long_click: paste_clip, swipe_down: paste, key_back_color: bgn, key_text_color: tgn}
+      - {click: '/', long_click: '\', key_back_color: bgn, key_text_color: tgn}
+      - {click: '.', long_click: ':', key_back_color: bgn, key_text_color: tgn}
+      - {click: 0, long_click: space2}
+      - {click: '=', long_click: '≠', key_back_color: bgn, key_text_color: tgn}
       - {click: Return, key_back_color: benter, key_text_color: tenter}
 
   seldon2:
@@ -3988,7 +4023,7 @@ preset_keys:
   space: {repeatable: false, preview: ' ', functional: false, label: '_______', send: space}
   space1: {repeatable: false, label: '空格', functional: false, send: space}
 
-  space2: {repeatable: false, label: '--', functional: false, send: space}
+  space2: {repeatable: false, label: ' ', functional: false, send: space}
 
   Clear: {label: 全清, send: Clear}
   Escape: {label: 取消, functional: false, send: Escape}
@@ -4030,7 +4065,7 @@ preset_keys:
   Henkan: {toggle: simplification, send: Mode_switch, states: [ 汉字, 汉字 ]}
   Charset_switch: {toggle: extended_charset, send: Mode_switch, states: [ 常用, 增广 ]}
   Punct_switch: {toggle: ascii_punct, send: Mode_switch, states: [ 。，, ．， ]}
-  liquid_keyboard_switch: { toggle: _liquid_keyboard, send: Mode_switch, states: [ 更多, 更多 ] }
+  liquid_keyboard_switch: { toggle: _liquid_keyboard, send: Mode_switch, states: [ ❖, ❖ ] }
   liquid_keyboard_clipboard: {label: 剪贴板, send: function, command: liquid_keyboard, option: "剪贴"}
   handwriting: {toggle: _handwriting, send: Mode_switch, states: [ 手写, 手写 ] }
   handwriting1: {toggle: _handwriting, send: Mode_switch, states: [ 写, 写 ] }
@@ -4041,7 +4076,8 @@ preset_keys:
 
   Keyboard_asimovb: {label: 返回, functional: false, send: Eisu_toggle, select: asimov}
   Keyboard_seldon1: {label: 123, functional: false, send: Eisu_toggle, select: seldon1}
-  Keyboard_seldon2: {label: ❖, functional: false, send: Eisu_toggle, select: seldon2}
+  Keyboard_seldon2: {label: 编辑, functional: false, send: Eisu_toggle, select: seldon2}
+
 
   Keyboard_letter: {label: 字母, functional: true, send: Eisu_toggle, select: default}
   Keyboard_default: {label: 返回, functional: false, send: Eisu_toggle, select: .default}
