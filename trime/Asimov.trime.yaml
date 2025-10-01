@@ -36,7 +36,7 @@ style:
   comment_font: comment.ttf #编码提示字体
   comment_height: 14 #编码提示区高度
   comment_on_top: true #编码提示在上方或右侧
-  comment_text_size: 12 #编码提示字号
+  comment_text_size: 14 #编码提示字号
   hanb_font: hanb.ttf #扩充字体
   horizontal: true #水平模式
   horizontal_gap: *hgap #键水平间距
@@ -63,7 +63,7 @@ style:
     movable: false #是否可移动窗口，或仅移动一次 true|false|once
     all_phrases: false #显示所有长词
   window: #悬浮窗口组件
-#    - {start: "", move: 'ㄓ ', end: ""}
+    - {start: "", move: 'ㄓ ', end: ""}
     - {start: "", composition: "%s", end: "", letter_spacing: 0.12} #letter_spacing需要Android5.0
     - {start: "\n", label: "%s.", candidate: "%s", comment: "%s", end: "", sep: "☁️️"}
   key_font: symbol.ttf #键盘字体
@@ -71,7 +71,7 @@ style:
   key_long_text_size: 18 #长标签字号
   key_text_size: 24 #键字号
   key_width: 10.0 #键宽，占屏幕宽的百分比
-  keyboards: [asimov, seldon1, seldon2, .default, letter, default, number, symbols, edit, move, bqrw1, bqrw2, bqrw3, bqrw4, bqrw5, bqrw6, bqqt1, bqqt2, bqqt3, bqqt4, bqqz1, bqqz2, bqqz3, bqqz4, bqqz5, bqqz6, bqpt1, bqpt2, bqhd1, bqhd2, bqhc1, bqhc2, bqhc3, bqlx1, bqlx2, bqlx3, bqlx4, bqlx5, bqlx6, bqkj1, bqkj2, bqkj3, bqkj4, bqkj5, bqfh1, bqfh2, bqfh3, bqfh4, kao_fond, kao_sad, kao_mad, kao_astonished, kao_impotent, kao_happy, numberb] #键盘配置
+  keyboards: [asimov, seldon1, seldon2, number, .default, letter, default, number_bak, symbols, edit, move, bqrw1, bqrw2, bqrw3, bqrw4, bqrw5, bqrw6, bqqt1, bqqt2, bqqt3, bqqt4, bqqz1, bqqz2, bqqz3, bqqz4, bqqz5, bqqz6, bqpt1, bqpt2, bqhd1, bqhd2, bqhc1, bqhc2, bqhc3, bqlx1, bqlx2, bqlx3, bqlx4, bqlx5, bqlx6, bqkj1, bqkj2, bqkj3, bqkj4, bqkj5, bqfh1, bqfh2, bqfh3, bqfh4, kao_fond, kao_sad, kao_mad, kao_astonished, kao_impotent, kao_happy, numberb] #键盘配置
   label_text_size: 22 #标签字号
   label_font: label.ttf #编标签字体
   latin_font: latin.ttf #西文本体
@@ -194,9 +194,9 @@ preset_color_schemes:
 
 
 
-  asimov_google:
-    dark_scheme: asimov_hong
-    name: 谷歌／黑橙
+  asimov_google_hong:
+    dark_scheme: asimov_hong_google
+    name: Light_谷歌／黑橙
     author: skoj <skoj@qq.com>
     text_color: 0xff666666
     candidate_text_color: 0xff000000
@@ -206,9 +206,8 @@ preset_color_schemes:
     hilited_back_color: 0xffFFFFFF
     hilited_candidate_text_color: 0xffFFFFFF
     hilited_candidate_back_color: 0xff3975CE
-
-  asimov_hong:
-    light_scheme: asimov_google
+  asimov_hong_google:
+    light_scheme: asimov_google_hong
     author: "风花絮"
     back_color: 0xff353638
     border_color: 0xff353638
@@ -219,9 +218,38 @@ preset_color_schemes:
     hilited_text_color: 0xffc9cfd1
     key_back_color: 0xff141617
     label_color: 0xffffffff
-    name: "黑橙／谷歌"
+    name: Dark_黑橙／谷歌
     off_key_text_color: 0xffd7d7d7
     text_color: 0xffcd8c52
+
+
+  asimov_google_steam:
+    dark_scheme: asimov_steam_google
+    name: Light_Google／Steam
+    author: skoj <skoj@qq.com>
+    text_color: 0xff666666
+    candidate_text_color: 0xff000000
+    back_color: 0xffFFFFFF
+    border_color: 0xffE2E2E2
+    hilited_text_color: 0xff000000
+    hilited_back_color: 0xffFFFFFF
+    hilited_candidate_text_color: 0xffFFFFFF
+    hilited_candidate_back_color: 0xff3975CE
+  asimov_steam_google:
+    light_scheme: asimov_google_steam
+    name: Dark_Steam/Google
+    author: "Patricivs <ipatrickmac@me.com>"
+    text_color: 0xff528ccd
+    back_color: 0xff171614
+    border_color: 0xff383635
+    label_color: 0xffffffff
+    hilited_text_color: 0xffd1cfc9
+    hilited_back_color: 0xff171614
+    candidate_text_color: 0xffffffff
+    comment_text_color: 0xffa9a7a7
+    hilited_candidate_text_color: 0xffffffff
+    hilited_comment_text_color: 0xffa9a7a7
+    hilited_candidate_back_color: 0xff314259
 
 
 
@@ -890,7 +918,7 @@ liquid_keyboard:
   single_width: 60    #single类型的按键宽度
   vertical_gap: 1     #纵向按键间隙
   margin_x: 0.5         #左右按键间隙的1/2
-  keyboards: [history, ascii, cn, math, emoji, exit, list, table, symbol, ids , pinyin, jp, unit, exit, grease, rusa, korea, lation, yinbiao, exit, clipboard, exit]  #tab列表
+  keyboards: [history, exit, ascii, cn, math, unit, symbol, list, table, ids, pinyin, jp, grease, rusa, korea, lation, yinbiao, emoji,clipboard, exit]  #tab列表
   exit:
     name: 返回
     type: NO_KEY
@@ -942,7 +970,7 @@ liquid_keyboard:
       - ～
   symbol:
     name: 特殊
-    keys: "△▽○◇□☆▲▼●◆■★▷◁▶◀♻♲†⚝✡⚹✦✸✹￼�×⌫☑☒✅❎✔✘✓✗☼☽♀☻◐㏂☀☾♂☹◑㏘☜☝☞☚☟☛▪•‥…∷※♩♪♫♬§°♭♯♮‖¶№◎¤۞℗®©卍卐℡™㏇Φ↖↑↗◤㊤◥←↔→㊧㊥㊨↙↓↘◣㊦◢⇄⇅⇆⇤↩⇥❏❐◲〼▢▣⇦⇧⇨⇩⇪↶▸◂▴▾✁↷✍⏍ϟ📝✎✆☱☰☴⚿⛮⚙☲☯☵⛶☩☐☳☷☶💬🗨⟲ღ✈☂🎤🌐🔍"
+    keys: "△▽○◇□☆▲▼●◆■★▷◁▶◀♻♲†⚝✡⚹✦✸✹�×⌫☑☒✅❎✔✘✓✗☼☽♀☻◐㏂☀☾♂☹◑㏘☜☝☞☚☟☛▪•‥…∷※♩♪♫♬§°♭♯♮‖¶№◎¤۞℗®©卍卐℡™㏇Φ↖↑↗◤㊤◥←↔→㊧㊥㊨↙↓↘◣㊦◢⇄⇅⇆⇤↩⇥❏❐◲〼▢▣⇦⇧⇨⇩⇪↶▸◂▴▾✁↷✍⏍ϟ📝✎✆☱☰☴⚿⛮⚙☲☯☵⛶☩☐☳☷☶💬🗨⟲ღ✈☂🎤🌐🔍"
   unit:
     name: 单位
     type: SINGLE
@@ -993,13 +1021,11 @@ liquid_keyboard:
 preset_keyboards:
 
 
-
   asimov:
     author: AsimovGod
     name: 26键默认布局
     width: 10
-  #  height: 48
-    ascii_mode: 0
+    ascii_mode: 1
     keys:
       - {click: q, long_click: '_', key_back_color: bh1, key_text_color: th1}
       - {click: w, long_click: '-', key_back_color: bh1, key_text_color: th1}
@@ -1034,78 +1060,81 @@ preset_keyboards:
       - {click: m, long_click: ';', key_back_color: bh3, key_text_color: th3}
       - {click: BackSpace, width: 15, swipe_up: Escape, key_back_color: bbs, key_text_color: tbs}
 
-      - {click: Menu, width: 15, key_back_color: benter, key_text_color: tenter}
+      - {click: Menu, long_click: Settings, width: 15, key_back_color: benter, key_text_color: tenter}
       - {click: liquid_keyboard_switch, long_click: liquid_keyboard_clipboard, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
-      - {click: ',', label: '，', long_click: "'", swipe_left: "Left", key_back_color: bh4, key_text_color: th4}
-      - {click: space, long_click: Mode_switch, swipe_up: Mode_switch, swipe_left: Mode_switch, swipe_right: Mode_switch, width: 30, key_back_color: bkg, key_text_color: tkg}
-      - {click: '.', label: '。', long_click: '"', swipe_right: "Right", key_back_color: bh4, key_text_color: th4}
+      - {click: ',', label: '，', long_click: "'", swipe_up: "''{Left}", key_back_color: bh4, key_text_color: th4}
+      - {click: space, long_click: Mode_switch, swipe_left: Mode_switch, swipe_right: Mode_switch, width: 30, key_back_color: bkg, key_text_color: tkg}
+      - {click: '.', label: '。', long_click: '"', swipe_up: '""{Left}', key_back_color: bh4, key_text_color: th4}
       - {click: Keyboard_seldon1, long_click: Keyboard_seldon2, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
-      - {click: Return, width: 15, key_back_color: benter, key_text_color: tenter}
+      - {click: Return, width: 15, long_click: CommitRawInput, key_back_color: benter, key_text_color: tenter}
+
 
   seldon1:
     author: AsimovGod
     name: 数字+
     width: 16.6
-   # height: 48
     ascii_mode: 1
-    keys:
-    
+    keys: 
       - {click: '<>{Left}', long_click: select_all, key_back_color: bgn, key_text_color: tgn}
       - {click: '+', long_click: '±', key_back_color: bgn, key_text_color: tgn}
-      - {click: 1}
-      - {click: 2}
-      - {click: 3}
+      - {click: 1, long_click: Home}
+      - {click: 2, long_click: Up}
+      - {click: 3, long_click: End}
       - {click: Keyboard_asimovb, long_click: Keyboard_seldon2, key_back_color: bgn, key_text_color: tgn}
 
       - {click: '{}{Left}', long_click: cut, key_back_color: bgn, key_text_color: tgn}
       - {click: '-', long_click: '_', key_back_color: bgn, key_text_color: tgn}
-      - {click: 4}
-      - {click: 5}
-      - {click: 6}
+      - {click: 4, long_click: Left}
+      - {click: 5, long_click: Shift_L2}
+      - {click: 6, long_click: Right}
       - {click: liquid_keyboard_switch, long_click: liquid_keyboard_clipboard, key_back_color: bbs, key_text_color: tbs}
 
 
       - {click: '[]{Left}', long_click: copy, key_back_color: bgn, key_text_color: tgn}
       - {click: '*', long_click: '^', key_back_color: bgn, key_text_color: tgn}
-      - {click: 7}
-      - {click: 8}
-      - {click: 9}
-      - {click: BackSpace, key_back_color: bgn, key_text_color: tgn}
+      - {click: 7, long_click: Page_Up}
+      - {click: 8, long_click: Down}
+      - {click: 9, long_click: Page_Down}
+      - {click: BackSpace, long_click: undo, swipe_up: redo, key_back_color: bgn, key_text_color: tgn}
  
       - {click: '(){Left}', long_click: paste_clip, swipe_down: paste, key_back_color: bgn, key_text_color: tgn}
       - {click: '/', long_click: '\', key_back_color: bgn, key_text_color: tgn}
       - {click: '.', long_click: ':', key_back_color: bgn, key_text_color: tgn}
       - {click: 0, long_click: space2}
       - {click: '=', long_click: '≠', key_back_color: bgn, key_text_color: tgn}
-      - {click: Return, key_back_color: benter, key_text_color: tenter}
+      - {click: Return, long_click: CommitRawInput, key_back_color: benter, key_text_color: tenter}
+
 
   seldon2:
-    ascii_mode: 1
     author: AsimovGod
     name: "编辑键盘"
     width: 20
-  #  height: *jpgd5
+    ascii_mode: 1
     keys:
       - {click: select_all}
       - {click: Home}
       - {click: Up}
       - {click: End}
-      - {click: Keyboard_asimovb, key_back_color: gnb, key_text_color: gnt, width: 20}
+      - {click: Keyboard_asimovb, long_click: Keyboard_seldon1, key_back_color: gnb, key_text_color: gnt, width: 20}
       - {click: cut}
       - {click: Left}
       - {click: Shift_L2}
       - {click: Right}
-      - {click: Keyboard_seldon1, key_back_color: gnb, key_text_color: gnt, width: 20}
-      - {click: copy}
-      - {click: undo}
-      - {click: Down}
-      - {click: redo}
       - {click: liquid_keyboard_switch, long_click: liquid_keyboard_clipboard, key_back_color: gnb, key_text_color: gnt, width: 20}
+      - {click: copy}
+      - {click: Page_Up}
+      - {click: Down}
+      - {click: Page_Down}
+      - {click: BackSpace, long_click: DeleteCandidate, key_back_color: gnb, key_text_color: gnt, width: 20}
       - {click: paste_clip, long_click: paste}
+      - {click: undo, long_click: redo}
       - {click: space1}
-      - {click: Tab1}
-      - {click: BackSpace}
-      - {click: Return, key_back_color: gnb, key_text_color: gnt, width: 20}
+      - {click: Mode_switch}
+      - {click: Return, long_click: CommitRawInput, key_back_color: gnb, key_text_color: gnt, width: 20}
+  
+
+  number:
+    __include: preset_keyboards/seldon1
 
 
 
@@ -1206,7 +1235,7 @@ preset_keyboards:
       - {click: space_R2, long_click: liquid_keyboard_switch, key_text_size: "18", key_back_color: bh4, key_text_color: th4}
       - {click: Return, swipe_up: Escape, width: 15, key_back_color: benter, key_text_color: tenter}
 
-  number:
+  number_bak:
     author: "暖暖"
     name: 数字+
     width: 16.6
@@ -4022,9 +4051,6 @@ preset_keys:
   BackSpace: {label: 退格, preview: '⇦', repeatable: true, functional: false, send: BackSpace}
   space: {repeatable: false, preview: ' ', functional: false, label: '_______', send: space}
   space1: {repeatable: false, label: '空格', functional: false, send: space}
-
-  space2: {repeatable: false, label: ' ', functional: false, send: space}
-
   Clear: {label: 全清, send: Clear}
   Escape: {label: 取消, functional: false, send: Escape}
   Home: {label: 行首, send: Home, functional: false}
@@ -4052,6 +4078,9 @@ preset_keys:
   x3: {text: '{Home}{Right}{Right}{Right}{Right}{Right}{Right}', label: 三字, functional: false}
   x4: {text: '{Home}{Right}{Right}{Right}{Right}{Right}{Right}{Right}{Right}', label: 四字, functional: false}
  # x1: {text: '{Home}{Right}{Right}', label: 单字, functional: false}
+
+  space2: {repeatable: false, label: '空格', functional: false, send: space}
+
   # rime组合键
   F4: {label: 方案菜单, send: F4}
   BackToPreviousSyllable: {label: 删音节, send: Control+BackSpace}
@@ -4060,7 +4089,7 @@ preset_keys:
   CommitComment: {label: 编码, send: Control+Shift+Return}
   DeleteCandidate: {label: 删词, send: Control+Delete, functional: false}
   # rime状态
-  Mode_switch: {toggle: ascii_mode, functional: false, send: Mode_switch, states: [ 中文, 西文 ]}
+  Mode_switch: {toggle: ascii_mode, functional: false, send: Mode_switch, states: [ 中zh, en英 ]}
   Zenkaku_Hankaku: {toggle: full_shape, send: Mode_switch, states: [ 半角, 全角 ]}
   Henkan: {toggle: simplification, send: Mode_switch, states: [ 汉字, 汉字 ]}
   Charset_switch: {toggle: extended_charset, send: Mode_switch, states: [ 常用, 增广 ]}

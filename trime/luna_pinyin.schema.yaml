@@ -18,15 +18,21 @@ schema:
     - stroke
 
 switches:
-  - name: ascii_mode
-    reset: 0
-    states: [ 中文, 西文 ]
-  - name: full_shape
-    states: [ 半角, 全角 ]
-  - name: simplification
-    states: [ 漢字, 汉字 ]
+  - options: [ _key_IME_switch ]
+    states: [ "◆  " ]
   - name: ascii_punct
-    states: [ 。，, ．， ]
+    states: [ "。，  ", "．，  " ] 
+  - name: full_shape
+    states: [ "半  ", "全  " ]
+  - options: [ _keyboard_asimov, _keyboard_seldon1, _keyboard_seldon2 ]
+    states: [ "    默认键盘    ", "    数字键盘    ", "    编辑键盘    " ]
+  - name: simplification
+    states: [ "  漢", "  汉" ]
+  - name: ascii_mode
+    reset: 1
+    states: [ "   中", "   en" ] 
+  - options: [ _key_Hide ]
+    states: [ "  ▼" ]
 
 engine:
   processors:
